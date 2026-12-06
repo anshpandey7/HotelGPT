@@ -150,7 +150,7 @@ export function Hero() {
                   selected={date} 
                   onSelect={setDate}
                   defaultMonth={date?.from}
-                  initialFocus 
+                  autoFocus
                   numberOfMonths={2}
                 />
               </PopoverContent>

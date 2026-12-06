@@ -138,7 +138,7 @@ export default function RevenuePage() {
                   cursor={{ fill: 'rgba(255,255,255,0.05)' }}
                   contentStyle={{ borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)', background: 'rgba(0,0,0,0.8)', backdropFilter: 'blur(12px)', color: 'white', boxShadow: '0 4px 20px -2px rgba(0, 0, 0, 0.5)' }}
                   itemStyle={{ color: '#d4af37', fontWeight: 'bold' }}
-                  formatter={(value: number) => [`₹${value.toLocaleString()}`, 'Revenue']}
+                  formatter={(value) => [`₹${Number(value ?? 0).toLocaleString()}`, 'Revenue']}
                 />
                 <Bar 
                   dataKey="revenue" 

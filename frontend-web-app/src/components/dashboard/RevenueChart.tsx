@@ -75,9 +75,9 @@ export function RevenueChart({ data }: RevenueChartProps) {
                 contentStyle={{ borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)', background: 'rgba(0,0,0,0.8)', backdropFilter: 'blur(12px)', color: 'white', boxShadow: '0 4px 20px -2px rgba(0, 0, 0, 0.5)' }}
                 itemStyle={{ fontWeight: 'bold' }}
                 labelStyle={{ color: '#94a3b8', marginBottom: '4px' }}
-                formatter={(value: number, name: string) => [
-                  name === 'revenue' ? `$${value.toLocaleString()}` : value,
-                  name.charAt(0).toUpperCase() + name.slice(1)
+                formatter={(value, name) => [
+                  name === 'revenue' ? `$${Number(value ?? 0).toLocaleString()}` : (value ?? 0),
+                  String(name ?? '').charAt(0).toUpperCase() + String(name ?? '').slice(1)
                 ]}
               />
               <Area 
